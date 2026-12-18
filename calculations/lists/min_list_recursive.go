@@ -4,8 +4,20 @@ package lists
 // Wenn die Liste leer ist, wird 0 zurückgegeben.
 // ZUSATZBEDINGUNG: Diese Funktion darf keine Schleife verwenden.
 func MinListRecursive(nums []int) int {
-	// TODO
-	return 0
+	var mini int
+
+	if len(nums) <= 1 {
+		if len(nums) <= 0 {
+			return 0
+			
+		}return mini
+	} else {
+		if nums[0] < MinListRecursive(nums[1:]) {
+			mini = nums[0]
+		}
+
+	}
+	return mini
 }
 
 // REMARKS
