@@ -6,9 +6,8 @@ import "fmt"
 // Zeichnet ein Quadrat mit dieser Seitenlänge auf der Konsole.
 // Das Quadrat soll komplett mit `#`-Zeichen gefüllt sein.
 func DrawSolidSquare(length int) {
-	for row := 0; row <= length; row++ {
-
-		for width := 0; width <= length; width++ {
+	for row := 1; row <= length; row++ {
+		for column := 1; column <= length; column++ {
 			fmt.Print("#")
 		}
 		fmt.Println()

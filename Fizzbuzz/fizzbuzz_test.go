@@ -1,5 +1,5 @@
 package main
 
-func ExampleFizzbuzz1() {
+func ExampleFizzbuzz() {
 	Fizzbuzz()
 }
